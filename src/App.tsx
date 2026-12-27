@@ -16,7 +16,7 @@ type ThemeMode = 'light' | 'gray' | 'dark';
 
 const STORAGE_KEY = 'cahier-des-fractions-progress-v1';
 const THEME_KEY = 'cahier-des-fractions-theme';
-const PDF_URL = '/assets/aistudio/les-fractionsv2pdf-111831_03708bd4.pdf';
+const PDF_URL = './assets/aistudio/les-fractionsv2pdf-111831_03708bd4.pdf';
 
 function loadProgress(): Record<string, UserAnswerState> {
   try {
