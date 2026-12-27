@@ -1,0 +1,6 @@
+{
+  "name": "Cahier des Fractions",
+  "description": "Leçons illustrées, laboratoires interactifs et 100 exercices corrigés sur les fractions du CE1 au CM2, d'après les nouveaux programmes officiels 2024–2025.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
